@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "313042519662",
+    "firebase_url": "https://urs-india.firebaseio.com",
+    "project_id": "urs-india",
+    "storage_bucket": "urs-india.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:313042519662:android:07ae3582dbb6a41365087f",
+        "android_client_info": {
+          "package_name": "com.ursindia.ursapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "313042519662-k53bc0g00p453d8lshng6imj5pk43kns.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ursindia.ursapp",
+            "certificate_hash": "88e114df13f0451a7038ad128f436978a415fc52"
+          }
+        },
+        {
+          "client_id": "313042519662-n649vtuql4up0g67o2kkn5i2cb84t5s8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWBMQ3am_mhmvZ6jGEDDUH1_jzQDp_hmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "313042519662-n649vtuql4up0g67o2kkn5i2cb84t5s8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
